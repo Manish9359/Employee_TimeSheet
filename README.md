@@ -2,6 +2,10 @@
 
 A full-stack employee timesheet, project allocation, shift roster, payroll, and reporting application built with **Django REST Framework** (backend) and **React + Vite** (frontend).
 
+## UI Preview
+
+![TimeSheet Portal Login](docs/screenshots/login.png)
+
 ## Tech Stack
 
 - **Backend:** Python, Django, Django REST Framework, SimpleJWT, PostgreSQL
