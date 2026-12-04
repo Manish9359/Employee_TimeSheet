@@ -79,7 +79,8 @@ Run database migrations, optionally seed sample data, and start the API server:
 ```bash
 python manage.py migrate
 
-# Optional: populate sample departments, users, projects, and holidays
+# Run database migrations and optionally create the admin user
+python manage.py migrate
 python seed_db.py
 
 # Start the backend server at http://127.0.0.1:8000
@@ -104,15 +105,13 @@ Vite is configured in `frontend/vite.config.js` to proxy `/api` requests to `htt
 
 ---
 
-## Default Seeded Accounts
+## Default Seeded Account
 
-If you ran `python seed_db.py`, the script prompts for the `admin` password (or reads `SEED_ADMIN_PASSWORD` from `backend/.env`) and creates:
+If you ran `python seed_db.py`, the script prompts for the `admin` password (or reads `SEED_ADMIN_PASSWORD` from `backend/.env`) and creates the system administrator account:
 
-| Role | Username | Initial Password |
+| Role | Username | Password |
 | :--- | :--- | :--- |
 | **Admin** | `admin` | Set via `SEED_ADMIN_PASSWORD` or prompt |
-| **Department Head** | `MGR001` – `MGR010` | Same as username (prompted to change on first login) |
-| **Employee** | `EMP001` – `EMP090` | Same as username (prompted to change on first login) |
 
 ---
 
