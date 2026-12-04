@@ -1,0 +1,1 @@
+# Calendar settings app initialization
